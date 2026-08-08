@@ -1,0 +1,3 @@
+@use '../abstracts/variables' as *;
+.section-padding { padding-block: $spacer-section; }
+.site-header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.95); border-bottom: 1px solid #f2f2ef; }

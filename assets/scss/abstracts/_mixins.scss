@@ -1,0 +1,6 @@
+@use 'variables' as *;
+@mixin button($bg, $color) { background: $bg; color: $color; border: 1px solid $bg; border-radius: 999px; font-weight: 600; }
+@mixin container { width: min(100% - 2rem, 1200px); margin-inline: auto; }
+@mixin breakpoint($point) { @if $point == lg { @media (min-width: 992px) { @content; } } @else if $point == xl { @media (min-width: 1200px) { @content; } } }
+@mixin flex($justify: flex-start, $align: center) { display: flex; justify-content: $justify; align-items: $align; }
+@mixin grid($columns: 2) { display: grid; grid-template-columns: repeat($columns, 1fr); }

@@ -1,0 +1,6 @@
+@use '../abstracts/variables' as *;
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { color: $ink; font-family: $font-primary; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -.04em; }
+p { color: $muted; line-height: 1.75; }

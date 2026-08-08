@@ -1,0 +1,15 @@
+// Homepage-specific compositions. Detailed production CSS is compiled in /assets/css/main.css.
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.hero {
+  background: linear-gradient(115deg, $white 0%, $white 54%, #fff7f6 100%);
+
+  &__actions { @include flex; gap: 1rem; flex-wrap: wrap; }
+  &__proof { @include flex; gap: .75rem; }
+}
+
+.pricing-card {
+  &--featured { border-color: $red; }
+  &__badge { background: $red; color: $white; }
+}

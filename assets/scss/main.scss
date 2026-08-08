@@ -1,0 +1,7 @@
+// Befiler SCSS entry point — modular 7-1-inspired architecture.
+@use 'abstracts/variables';
+@use 'abstracts/mixins';
+@use 'base/base';
+@use 'components/components';
+@use 'layout/layout';
+@use 'pages/home';
